@@ -1,0 +1,13 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "The Mystery Room",
+    "description": "",
+    "home_page_url": "https://YOUR-USERNAME.github.io/the-mystery-room",
+    "feed_url": "https://YOUR-USERNAME.github.io/the-mystery-room/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Nehru House"
+    },
+    "items": [
+    ]
+}

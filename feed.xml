@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>The Mystery Room</title>
+    <link href="https://YOUR-USERNAME.github.io/the-mystery-room/feed.xml" rel="self" />
+    <link href="https://YOUR-USERNAME.github.io/the-mystery-room" />
+    <updated>1970-01-01T05:30:00+05:30</updated>
+    <author>
+        <name>Nehru House</name>
+    </author>
+    <id>https://YOUR-USERNAME.github.io/the-mystery-room</id>
+
+</feed>

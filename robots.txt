@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://YOUR-USERNAME.github.io/the-mystery-room/sitemap.xml

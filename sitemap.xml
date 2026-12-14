@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="https://YOUR-USERNAME.github.io/the-mystery-room/sitemap.xsl"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url>
+<loc>https://YOUR-USERNAME.github.io/the-mystery-room/</loc>
+</url>
+<url>
+<loc>https://YOUR-USERNAME.github.io/the-mystery-room/case-files/</loc>
+<lastmod>2026-12-14T19:33:38+05:30</lastmod>
+</url>
+<url>
+<loc>https://YOUR-USERNAME.github.io/the-mystery-room/investigation-room/</loc>
+<lastmod>2026-12-14T20:09:25+05:30</lastmod>
+</url>
+<url>
+<loc>https://YOUR-USERNAME.github.io/the-mystery-room/the-achievement-room/</loc>
+<lastmod>2026-12-14T20:05:07+05:30</lastmod>
+</url>
+<url>
+<loc>https://YOUR-USERNAME.github.io/the-mystery-room/the-detective-academy/</loc>
+<lastmod>2026-12-14T20:10:51+05:30</lastmod>
+</url>
+</urlset>
